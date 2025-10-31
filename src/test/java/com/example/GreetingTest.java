@@ -6,15 +6,13 @@ import static org.junit.jupiter.api.Assertions.assertEquals;
 class GreetingTest {
     @Test
     void testHelloBasic() {
-        Greeting greeting = new Greeting();
-        String result = greeting.sayHello("World");
-        assertEquals("Hello, World", result);
-    }
-
-    @Test
-    void testHelloNull() {
-        Greeting greeting = new Greeting();
-        String result = greeting.sayHello(null);
-        assertEquals("Hello, Friend", result);
+        // 1. Arrange (ยังไม่มีคลาสนี้)
+        // Greeting greeting = new Greeting();
+        // 2. Act (ยังไม่มีเมธอดนี้)
+        // String result = greeting.sayHello("World");
+        // 3. Assert
+        // assertEquals("Hello, World", result);
+        // ตอนนี้เราจะ "แกล้ง" ให้มันพัง
+        assertEquals("Hello, World", "test failed");
     }
 }
